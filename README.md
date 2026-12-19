@@ -35,3 +35,16 @@ GemDesk uses a standard Gemini API key, which is billed separately from the cons
 npm install
 npm run tauri dev      # Run locally
 npm run tauri build    # Build .AppImage and .deb packages
+```
+
+## Customizing Model Pricing
+
+GemDesk ships with bundled rates in `config/default_pricing.json`. To override them without recompiling, place a modified `pricing.json` in:
+
+```
+~/.local/share/io.github.soulreserve.gemdesk/pricing.json
+```
+
+## Support
+
+GemDesk is free and open source. If it saves you time or earns a spot on your desktop, optional tips via [GitHub Sponsors](https://github.com/sponsors/Soulreserve) help cover API testing costs and ongoing Linux builds.

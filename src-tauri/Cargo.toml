@@ -1,0 +1,24 @@
+[package]
+name = "gemdesk"
+version = "1.0.0"
+description = "Lightweight Linux desktop client for Gemini (BYO API key)"
+authors = ["Soulreserve"]
+license = "MIT"
+repository = "https://github.com/Soulreserve/GemDesk"
+edition = "2021"
+rust-version = "1.92"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2.13", features = ["tray-icon"] }
+tauri-plugin-global-shortcut = "2.4"
+rusqlite = { version = "0.44", features = ["bundled"] }
+reqwest = { version = "0.13", features = ["json", "stream"] }
+futures-util = "0.3"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+uuid = { version = "1", features = ["v4"] }
+# sync-secret-service = persistent storage in GNOME Keyring / KWallet via libsecret on Linux
+keyring = { version = "3", features = ["sync-secret-service"] }
